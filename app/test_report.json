@@ -1,0 +1,319 @@
+{
+ "opened": true,
+ "openedAt": "2026-12-19T21:44:10",
+ "n": 23,
+ "models": [
+  {
+   "name": "Core model (Rwanda's two rates)",
+   "score": -27.09230628752027,
+   "perMatch": -1.1779263603269683
+  },
+  {
+   "name": "Baseline (average international rates)",
+   "score": -27.978061388032188,
+   "perMatch": -1.2164374516535734
+  },
+  {
+   "name": "Opponent model (team ratings)",
+   "score": -24.398804133242837,
+   "perMatch": -1.060817571010558
+  }
+ ],
+ "totals": [
+  {
+   "model": "Core model (Rwanda's two rates)",
+   "win": 7.2579253646089965,
+   "draw": 6.564019464738347,
+   "loss": 9.178055170652655,
+   "actualWin": 8,
+   "actualDraw": 4,
+   "actualLoss": 11,
+   "avgGap": 0.07431940477502458
+  },
+  {
+   "model": "Baseline (average international rates)",
+   "win": 8.548016483325043,
+   "draw": 5.9039670333499235,
+   "loss": 8.548016483325043,
+   "actualWin": 8,
+   "actualDraw": 4,
+   "actualLoss": 11,
+   "avgGap": 0.0710719859905786
+  },
+  {
+   "model": "Opponent model (team ratings)",
+   "win": 6.884343049784585,
+   "draw": 6.113146598330145,
+   "loss": 10.002510351885268,
+   "actualWin": 8,
+   "actualDraw": 4,
+   "actualLoss": 11,
+   "avgGap": 0.06125062603855495
+  }
+ ],
+ "bins": [
+  {
+   "label": "under 25%",
+   "n": 10,
+   "predicted": 0.14929664682268393,
+   "actual": 0.2
+  },
+  {
+   "label": "25-45%",
+   "n": 8,
+   "predicted": 0.31701862484570076,
+   "actual": 0.25
+  },
+  {
+   "label": "over 45%",
+   "n": 5,
+   "predicted": 0.571045516558428,
+   "actual": 0.8
+  }
+ ],
+ "binModel": "Opponent model (team ratings)",
+ "coreAvgGap": 0.07431940477502458,
+ "verdictModel": "Opponent model (team ratings)",
+ "verdict": "calibrated",
+ "verdictWhy": "the average gap is 10 points, with no clear pattern.",
+ "question": {
+  "lamFor": 0.9130434782608695,
+  "lamAgainst": 1.173913043478261,
+  "attackWins": 0.8630322569764132,
+  "defenceWins": 0.6112062823452308,
+  "answer": "attack",
+  "sentence": "On the 23 test matches, Rwanda scored 0.91 and conceded 1.17 goals per match. With those rates, scoring 0.3 more adds 0.86 wins per 10 and conceding 0.3 fewer adds 0.61, so the answer (attack) still holds for the current team. (23 matches is a small sample, so this is a rough check.)"
+ },
+ "matches": [
+  {
+   "date": "2024-06-06",
+   "opp": "Benin",
+   "gf": 0,
+   "ga": 1,
+   "venue": "neutral",
+   "pWin": 0.3155619723743041,
+   "pDraw": 0.28539215064079776,
+   "pLoss": 0.3990458769848981
+  },
+  {
+   "date": "2024-06-11",
+   "opp": "Lesotho",
+   "gf": 1,
+   "ga": 0,
+   "venue": "neutral",
+   "pWin": 0.3155619723743041,
+   "pDraw": 0.28539215064079776,
+   "pLoss": 0.3990458769848981
+  },
+  {
+   "date": "2024-09-04",
+   "opp": "Libya",
+   "gf": 1,
+   "ga": 1,
+   "venue": "away",
+   "pWin": 0.3155619723743041,
+   "pDraw": 0.28539215064079776,
+   "pLoss": 0.3990458769848981
+  },
+  {
+   "date": "2024-09-10",
+   "opp": "Nigeria",
+   "gf": 0,
+   "ga": 0,
+   "venue": "home",
+   "pWin": 0.3155619723743041,
+   "pDraw": 0.28539215064079776,
+   "pLoss": 0.3990458769848981
+  },
+  {
+   "date": "2024-10-11",
+   "opp": "Benin",
+   "gf": 0,
+   "ga": 3,
+   "venue": "neutral",
+   "pWin": 0.3155619723743041,
+   "pDraw": 0.28539215064079776,
+   "pLoss": 0.3990458769848981
+  },
+  {
+   "date": "2024-10-15",
+   "opp": "Benin",
+   "gf": 2,
+   "ga": 1,
+   "venue": "home",
+   "pWin": 0.3155619723743041,
+   "pDraw": 0.28539215064079776,
+   "pLoss": 0.3990458769848981
+  },
+  {
+   "date": "2024-11-14",
+   "opp": "Libya",
+   "gf": 0,
+   "ga": 1,
+   "venue": "home",
+   "pWin": 0.3155619723743041,
+   "pDraw": 0.28539215064079776,
+   "pLoss": 0.3990458769848981
+  },
+  {
+   "date": "2024-11-18",
+   "opp": "Nigeria",
+   "gf": 2,
+   "ga": 1,
+   "venue": "away",
+   "pWin": 0.3155619723743041,
+   "pDraw": 0.28539215064079776,
+   "pLoss": 0.3990458769848981
+  },
+  {
+   "date": "2025-03-21",
+   "opp": "Nigeria",
+   "gf": 0,
+   "ga": 2,
+   "venue": "home",
+   "pWin": 0.3155619723743041,
+   "pDraw": 0.28539215064079776,
+   "pLoss": 0.3990458769848981
+  },
+  {
+   "date": "2025-03-25",
+   "opp": "Lesotho",
+   "gf": 1,
+   "ga": 1,
+   "venue": "home",
+   "pWin": 0.3155619723743041,
+   "pDraw": 0.28539215064079776,
+   "pLoss": 0.3990458769848981
+  },
+  {
+   "date": "2025-06-05",
+   "opp": "Algeria",
+   "gf": 0,
+   "ga": 2,
+   "venue": "away",
+   "pWin": 0.3155619723743041,
+   "pDraw": 0.28539215064079776,
+   "pLoss": 0.3990458769848981
+  },
+  {
+   "date": "2025-06-09",
+   "opp": "Algeria",
+   "gf": 0,
+   "ga": 2,
+   "venue": "away",
+   "pWin": 0.3155619723743041,
+   "pDraw": 0.28539215064079776,
+   "pLoss": 0.3990458769848981
+  },
+  {
+   "date": "2025-09-06",
+   "opp": "Nigeria",
+   "gf": 0,
+   "ga": 1,
+   "venue": "away",
+   "pWin": 0.3155619723743041,
+   "pDraw": 0.28539215064079776,
+   "pLoss": 0.3990458769848981
+  },
+  {
+   "date": "2025-09-09",
+   "opp": "Zimbabwe",
+   "gf": 1,
+   "ga": 0,
+   "venue": "neutral",
+   "pWin": 0.3155619723743041,
+   "pDraw": 0.28539215064079776,
+   "pLoss": 0.3990458769848981
+  },
+  {
+   "date": "2025-10-10",
+   "opp": "Benin",
+   "gf": 0,
+   "ga": 1,
+   "venue": "home",
+   "pWin": 0.3155619723743041,
+   "pDraw": 0.28539215064079776,
+   "pLoss": 0.3990458769848981
+  },
+  {
+   "date": "2025-10-14",
+   "opp": "South Africa",
+   "gf": 0,
+   "ga": 3,
+   "venue": "away",
+   "pWin": 0.3155619723743041,
+   "pDraw": 0.28539215064079776,
+   "pLoss": 0.3990458769848981
+  },
+  {
+   "date": "2026-03-27",
+   "opp": "Grenada",
+   "gf": 4,
+   "ga": 0,
+   "venue": "home",
+   "pWin": 0.3155619723743041,
+   "pDraw": 0.28539215064079776,
+   "pLoss": 0.3990458769848981
+  },
+  {
+   "date": "2026-03-30",
+   "opp": "Estonia",
+   "gf": 2,
+   "ga": 0,
+   "venue": "home",
+   "pWin": 0.3155619723743041,
+   "pDraw": 0.28539215064079776,
+   "pLoss": 0.3990458769848981
+  },
+  {
+   "date": "2026-09-25",
+   "opp": "Liberia",
+   "gf": 3,
+   "ga": 1,
+   "venue": "home",
+   "pWin": 0.3155619723743041,
+   "pDraw": 0.28539215064079776,
+   "pLoss": 0.3990458769848981
+  },
+  {
+   "date": "2026-09-29",
+   "opp": "Cape Verde",
+   "gf": 2,
+   "ga": 1,
+   "venue": "away",
+   "pWin": 0.3155619723743041,
+   "pDraw": 0.28539215064079776,
+   "pLoss": 0.3990458769848981
+  },
+  {
+   "date": "2026-10-05",
+   "opp": "Kenya",
+   "gf": 0,
+   "ga": 0,
+   "venue": "home",
+   "pWin": 0.3155619723743041,
+   "pDraw": 0.28539215064079776,
+   "pLoss": 0.3990458769848981
+  },
+  {
+   "date": "2026-11-13",
+   "opp": "Mali",
+   "gf": 2,
+   "ga": 3,
+   "venue": "away",
+   "pWin": 0.3155619723743041,
+   "pDraw": 0.28539215064079776,
+   "pLoss": 0.3990458769848981
+  },
+  {
+   "date": "2026-11-17",
+   "opp": "Mali",
+   "gf": 0,
+   "ga": 2,
+   "venue": "home",
+   "pWin": 0.3155619723743041,
+   "pDraw": 0.28539215064079776,
+   "pLoss": 0.3990458769848981
+  }
+ ]
+}

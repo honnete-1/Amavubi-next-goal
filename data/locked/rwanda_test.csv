@@ -1,0 +1,24 @@
+date,opponent,goals_for,goals_against,venue,competitive,tournament
+2024-06-06,Benin,0,1,neutral,True,FIFA World Cup qualification
+2024-06-11,Lesotho,1,0,neutral,True,FIFA World Cup qualification
+2024-09-04,Libya,1,1,away,True,African Cup of Nations qualification
+2024-09-10,Nigeria,0,0,home,True,African Cup of Nations qualification
+2024-10-11,Benin,0,3,neutral,True,African Cup of Nations qualification
+2024-10-15,Benin,2,1,home,True,African Cup of Nations qualification
+2024-11-14,Libya,0,1,home,True,African Cup of Nations qualification
+2024-11-18,Nigeria,2,1,away,True,African Cup of Nations qualification
+2025-03-21,Nigeria,0,2,home,True,FIFA World Cup qualification
+2025-03-25,Lesotho,1,1,home,True,FIFA World Cup qualification
+2025-06-05,Algeria,0,2,away,False,Friendly
+2025-06-09,Algeria,0,2,away,False,Friendly
+2025-09-06,Nigeria,0,1,away,True,FIFA World Cup qualification
+2025-09-09,Zimbabwe,1,0,neutral,True,FIFA World Cup qualification
+2025-10-10,Benin,0,1,home,True,FIFA World Cup qualification
+2025-10-14,South Africa,0,3,away,True,FIFA World Cup qualification
+2026-03-27,Grenada,4,0,home,True,FIFA Series
+2026-03-30,Estonia,2,0,home,True,FIFA Series
+2026-09-25,Liberia,3,1,home,True,African Cup of Nations qualification
+2026-09-29,Cape Verde,2,1,away,True,African Cup of Nations qualification
+2026-10-05,Kenya,0,0,home,False,Friendly
+2026-11-13,Mali,2,3,away,True,African Cup of Nations qualification
+2026-11-17,Mali,0,2,home,True,African Cup of Nations qualification

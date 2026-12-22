@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <title>Illustration of a floodlit football stadium seen from the stands (placeholder until a real photo is ready)</title>
+  <defs>
+    <pattern id="crowd" width="28" height="22" patternUnits="userSpaceOnUse">
+      <rect width="28" height="22" fill="#133b87"/>
+      <circle cx="7" cy="8" r="5" fill="#c2cfe0"/>
+      <circle cx="21" cy="14" r="5" fill="#FAD201"/>
+      <circle cx="21" cy="5" r="3" fill="#6a91c1"/>
+      <circle cx="7" cy="18" r="3" fill="#a5b848"/>
+    </pattern>
+    <pattern id="crowd2" width="22" height="18" patternUnits="userSpaceOnUse">
+      <rect width="22" height="18" fill="#10255a"/>
+      <circle cx="5" cy="6" r="4" fill="#a3bbd7"/>
+      <circle cx="16" cy="12" r="4" fill="#FAD201"/>
+      <circle cx="16" cy="3" r="2" fill="#c2cfe0"/>
+    </pattern>
+  </defs>
+  <rect width="1920" height="1080" fill="#090d10"/>
+  <!-- far stand -->
+  <polygon points="0,170 1920,170 1920,430 0,430" fill="url(#crowd2)"/>
+  <rect x="0" y="150" width="1920" height="26" fill="#3a4f44"/>
+  <rect x="0" y="420" width="1920" height="18" fill="#FAD201"/>
+  <!-- roof and floodlights -->
+  <polygon points="0,0 1920,0 1920,120 0,150" fill="#10255a"/>
+  <g fill="#F3F5EE">
+    <rect x="240" y="40" width="160" height="40" rx="4"/>
+    <rect x="880" y="30" width="160" height="40" rx="4"/>
+    <rect x="1520" y="40" width="160" height="40" rx="4"/>
+  </g>
+  <g fill="#babd59" opacity="0.18">
+    <polygon points="240,80 400,80 760,700 -100,700"/>
+    <polygon points="880,70 1040,70 1400,700 520,700"/>
+    <polygon points="1520,80 1680,80 2020,700 1160,700"/>
+  </g>
+  <!-- pitch, in perspective, with stripes -->
+  <polygon points="140,438 1780,438 2100,1080 -180,1080" fill="#627960"/>
+  <g fill="#3a4f44">
+    <polygon points="140,438 345,438 105,1080 -180,1080"/>
+    <polygon points="550,438 755,438 680,1080 390,1080"/>
+    <polygon points="960,438 1165,438 1250,1080 960,1080"/>
+    <polygon points="1370,438 1575,438 1820,1080 1535,1080"/>
+  </g>
+  <g fill="none" stroke="#F3F5EE" stroke-width="5">
+    <polygon points="210,470 1710,470 1960,1040 -40,1040"/>
+    <line x1="960" y1="470" x2="960" y2="1040"/>
+    <ellipse cx="960" cy="700" rx="190" ry="70"/>
+    <polygon points="210,560 470,560 430,860 120,860"/>
+    <polygon points="1450,560 1710,560 1800,860 1490,860"/>
+  </g>
+  <!-- distant players -->
+  <g>
+    <circle cx="700" cy="640" r="14" fill="#133b87" stroke="#a5b848" stroke-width="4"/>
+    <circle cx="820" cy="720" r="16" fill="#133b87" stroke="#a5b848" stroke-width="4"/>
+    <circle cx="1010" cy="660" r="14" fill="#133b87" stroke="#a5b848" stroke-width="4"/>
+    <circle cx="1180" cy="760" r="17" fill="#ffffff" stroke="#090d10" stroke-width="4"/>
+    <circle cx="1300" cy="640" r="14" fill="#ffffff" stroke="#090d10" stroke-width="4"/>
+    <circle cx="1080" cy="820" r="18" fill="#ffffff" stroke="#090d10" stroke-width="4"/>
+    <circle cx="560" cy="780" r="17" fill="#133b87" stroke="#a5b848" stroke-width="4"/>
+    <circle cx="935" cy="735" r="8" fill="#F3F5EE"/>
+  </g>
+  <!-- near stand rail -->
+  <rect x="0" y="1010" width="1920" height="70" fill="url(#crowd)"/>
+</svg>

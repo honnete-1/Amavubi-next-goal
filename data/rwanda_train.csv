@@ -1,0 +1,263 @@
+date,opponent,goals_for,goals_against,venue,competitive,tournament
+1976-07-03,DR Congo,1,6,neutral,False,Friendly
+1979-01-10,Gabon,2,2,home,False,Friendly
+1981-04-26,Ethiopia,0,1,away,True,African Cup of Nations qualification
+1981-05-10,Ethiopia,1,0,home,True,African Cup of Nations qualification
+1982-08-30,Burundi,0,1,away,False,Friendly
+1982-09-19,Somalia,1,0,away,True,African Cup of Nations qualification
+1983-04-10,Tunisia,0,5,away,True,African Cup of Nations qualification
+1983-04-24,Tunisia,0,1,home,True,African Cup of Nations qualification
+1986-09-21,Uganda,0,1,away,False,Friendly
+1986-11-25,Kenya,3,2,away,False,Friendly
+1995-11-26,Uganda,0,0,away,True,CECAFA Cup
+1995-11-29,Zanzibar,1,2,neutral,True,CECAFA Cup
+1995-11-30,Kenya,0,1,neutral,True,CECAFA Cup
+1996-06-02,Tunisia,1,3,home,True,FIFA World Cup qualification
+1996-06-16,Tunisia,0,2,away,True,FIFA World Cup qualification
+1996-08-17,Uganda,0,0,home,False,Friendly
+1996-11-07,Uganda,2,3,away,False,Friendly
+1996-11-08,Uganda,1,1,away,False,Friendly
+1996-11-19,Kenya,1,2,neutral,True,CECAFA Cup
+1996-11-22,Zanzibar,1,1,neutral,True,CECAFA Cup
+1998-07-05,Tanzania,2,0,home,False,Friendly
+1998-07-06,Tanzania,2,2,home,False,Friendly
+1998-08-01,Uganda,0,5,away,True,African Cup of Nations qualification
+1998-08-16,Uganda,0,0,home,True,African Cup of Nations qualification
+1999-07-24,Djibouti,4,1,home,True,CECAFA Cup
+1999-07-28,Tanzania,0,0,home,True,CECAFA Cup
+1999-07-31,Uganda,1,0,home,True,CECAFA Cup
+1999-08-03,Kenya,0,0,home,True,CECAFA Cup
+1999-08-07,Burundi,0,0,home,True,CECAFA Cup
+1999-12-11,Malawi,1,1,away,False,Friendly
+1999-12-13,Malawi,1,1,away,False,Friendly
+1999-12-15,Malawi,2,1,away,False,Friendly
+2000-04-09,Ivory Coast,2,2,home,True,FIFA World Cup qualification
+2000-04-23,Ivory Coast,0,2,away,True,FIFA World Cup qualification
+2000-06-24,Uganda,1,2,away,False,Friendly
+2000-07-02,Congo,2,1,home,True,African Cup of Nations qualification
+2000-07-04,Uganda,2,0,home,False,Friendly
+2000-07-16,Congo,1,5,away,True,African Cup of Nations qualification
+2000-10-28,Eritrea,1,0,neutral,False,Friendly
+2000-10-29,Zambia,2,0,away,False,Friendly
+2000-10-30,Zimbabwe,1,0,neutral,False,Friendly
+2000-11-22,Kenya,2,1,neutral,True,CECAFA Cup
+2000-11-25,Eritrea,1,1,neutral,True,CECAFA Cup
+2000-11-29,Uganda,1,3,away,True,CECAFA Cup
+2000-12-02,Ethiopia,1,1,neutral,True,CECAFA Cup
+2001-12-08,Somalia,3,0,home,True,CECAFA Cup
+2001-12-12,Eritrea,1,0,home,True,CECAFA Cup
+2001-12-15,Kenya,0,0,home,True,CECAFA Cup
+2001-12-18,Uganda,3,2,home,True,CECAFA Cup
+2001-12-20,Ethiopia,0,1,home,True,CECAFA Cup
+2002-08-24,Kenya,0,0,home,False,Friendly
+2002-10-13,Ghana,2,4,away,True,African Cup of Nations qualification
+2002-11-30,Zanzibar,1,0,neutral,True,CECAFA Cup
+2002-12-03,Somalia,1,0,neutral,True,CECAFA Cup
+2002-12-06,Uganda,1,2,neutral,True,CECAFA Cup
+2002-12-09,Ethiopia,1,0,neutral,True,CECAFA Cup
+2002-12-11,Tanzania,0,3,away,True,CECAFA Cup
+2002-12-14,Uganda,2,1,neutral,True,CECAFA Cup
+2003-03-15,Burundi,4,2,home,False,Friendly
+2003-03-22,Zambia,1,1,home,False,Friendly
+2003-03-24,Zambia,0,3,home,False,Friendly
+2003-03-29,Uganda,0,0,home,True,African Cup of Nations qualification
+2003-06-07,Uganda,1,0,away,True,African Cup of Nations qualification
+2003-07-06,Ghana,1,0,home,True,African Cup of Nations qualification
+2003-09-14,Kenya,0,1,home,False,Friendly
+2003-10-12,Namibia,3,0,home,True,FIFA World Cup qualification
+2003-10-22,India,1,3,away,True,Afro-Asian Games
+2003-10-31,Zimbabwe,2,2,neutral,True,Afro-Asian Games
+2003-11-15,Namibia,1,1,away,True,FIFA World Cup qualification
+2003-12-02,Zanzibar,2,2,neutral,True,CECAFA Cup
+2003-12-04,Sudan,0,3,away,True,CECAFA Cup
+2003-12-08,Kenya,1,1,neutral,True,CECAFA Cup
+2003-12-10,Uganda,0,2,neutral,True,CECAFA Cup
+2004-01-08,Egypt,1,5,away,False,Friendly
+2004-01-24,Tunisia,1,2,away,True,African Cup of Nations
+2004-01-28,Guinea,1,1,neutral,True,African Cup of Nations
+2004-02-01,DR Congo,1,0,neutral,True,African Cup of Nations
+2004-05-28,Uganda,1,1,home,False,Friendly
+2004-06-05,Nigeria,0,2,away,True,FIFA World Cup qualification
+2004-06-19,Gabon,3,1,home,True,FIFA World Cup qualification
+2004-07-03,Zimbabwe,0,2,home,True,FIFA World Cup qualification
+2004-08-14,Uganda,2,1,away,False,Friendly
+2004-08-28,Zambia,1,2,away,False,Friendly
+2004-09-05,Angola,0,1,away,True,FIFA World Cup qualification
+2004-10-09,Algeria,1,1,home,True,FIFA World Cup qualification
+2004-12-11,Zanzibar,4,2,neutral,True,CECAFA Cup
+2004-12-13,Burundi,1,3,neutral,True,CECAFA Cup
+2004-12-15,Ethiopia,0,0,away,True,CECAFA Cup
+2004-12-19,Tanzania,5,1,neutral,True,CECAFA Cup
+2005-03-12,Kenya,1,1,away,False,Friendly
+2005-03-27,Algeria,0,1,away,True,FIFA World Cup qualification
+2005-06-05,Nigeria,1,1,home,True,FIFA World Cup qualification
+2005-06-18,Gabon,0,3,away,True,FIFA World Cup qualification
+2005-09-04,Zimbabwe,1,3,away,True,FIFA World Cup qualification
+2005-10-08,Angola,0,1,home,True,FIFA World Cup qualification
+2005-11-26,Zanzibar,0,1,home,True,CECAFA Cup
+2005-11-30,Eritrea,3,2,home,True,CECAFA Cup
+2005-12-04,Burundi,2,0,home,True,CECAFA Cup
+2005-12-06,Tanzania,3,1,home,True,CECAFA Cup
+2005-12-08,Uganda,1,0,home,True,CECAFA Cup
+2005-12-10,Ethiopia,0,1,home,True,CECAFA Cup
+2006-07-26,Uganda,1,1,home,False,Friendly
+2006-07-30,Tanzania,0,1,away,False,Friendly
+2006-09-03,Cameroon,0,3,home,True,African Cup of Nations qualification
+2006-10-08,Liberia,2,3,away,True,African Cup of Nations qualification
+2006-11-27,Somalia,3,0,neutral,True,CECAFA Cup
+2006-11-30,Uganda,0,1,neutral,True,CECAFA Cup
+2006-12-03,Sudan,0,0,neutral,True,CECAFA Cup
+2006-12-05,Tanzania,2,1,neutral,True,CECAFA Cup
+2006-12-08,Zambia,0,1,neutral,True,CECAFA Cup
+2006-12-10,Uganda,0,0,neutral,True,CECAFA Cup
+2007-03-25,Equatorial Guinea,1,3,away,True,African Cup of Nations qualification
+2007-05-27,Burundi,1,0,home,False,Friendly
+2007-06-02,Equatorial Guinea,2,0,home,True,African Cup of Nations qualification
+2007-06-10,Kenya,0,2,away,False,Friendly
+2007-06-17,Cameroon,1,2,away,True,African Cup of Nations qualification
+2007-09-08,Liberia,4,0,home,True,African Cup of Nations qualification
+2007-12-09,Eritrea,2,1,neutral,True,CECAFA Cup
+2007-12-11,Uganda,0,2,neutral,True,CECAFA Cup
+2007-12-13,Djibouti,9,0,neutral,True,CECAFA Cup
+2007-12-18,Zanzibar,0,0,neutral,True,CECAFA Cup
+2007-12-20,Uganda,1,0,neutral,True,CECAFA Cup
+2007-12-22,Sudan,2,2,neutral,True,CECAFA Cup
+2008-02-06,Burundi,0,0,away,False,Friendly
+2008-05-31,Mauritania,3,0,home,True,FIFA World Cup qualification
+2008-06-14,Morocco,3,1,home,True,FIFA World Cup qualification
+2008-06-21,Morocco,0,2,away,True,FIFA World Cup qualification
+2008-09-06,Mauritania,1,0,away,True,FIFA World Cup qualification
+2008-11-19,Togo,0,1,away,False,Friendly
+2009-01-01,Uganda,0,4,away,True,CECAFA Cup
+2009-01-05,Somalia,3,0,neutral,True,CECAFA Cup
+2009-01-07,Tanzania,0,2,neutral,True,CECAFA Cup
+2009-01-09,Zanzibar,3,0,neutral,True,CECAFA Cup
+2009-03-28,Algeria,0,0,home,True,FIFA World Cup qualification
+2009-05-31,Malawi,0,2,away,False,Friendly
+2009-06-06,Zambia,0,1,away,True,FIFA World Cup qualification
+2009-07-05,Egypt,0,3,away,True,FIFA World Cup qualification
+2009-08-12,Tanzania,1,2,home,False,Friendly
+2009-09-05,Egypt,0,1,home,True,FIFA World Cup qualification
+2009-10-11,Algeria,1,3,away,True,FIFA World Cup qualification
+2009-11-14,Zambia,0,0,home,True,FIFA World Cup qualification
+2009-11-29,Somalia,1,0,neutral,True,CECAFA Cup
+2009-12-03,Eritrea,2,1,neutral,True,CECAFA Cup
+2009-12-10,Tanzania,2,1,neutral,True,CECAFA Cup
+2009-12-13,Uganda,0,2,neutral,True,CECAFA Cup
+2010-01-07,Ivory Coast,0,2,neutral,False,Friendly
+2010-09-04,Ivory Coast,0,3,away,True,African Cup of Nations qualification
+2010-10-09,Benin,0,3,home,True,African Cup of Nations qualification
+2010-11-17,Malawi,1,2,away,False,Friendly
+2010-12-01,Sudan,0,0,neutral,True,CECAFA Cup
+2010-12-03,Zanzibar,0,0,neutral,True,CECAFA Cup
+2010-12-08,Tanzania,0,1,away,True,CECAFA Cup
+2011-03-26,Burundi,3,1,home,True,African Cup of Nations qualification
+2011-06-05,Burundi,1,3,away,True,African Cup of Nations qualification
+2011-09-03,Ivory Coast,0,5,home,True,African Cup of Nations qualification
+2011-10-09,Benin,1,0,away,True,African Cup of Nations qualification
+2011-11-11,Eritrea,1,1,away,True,FIFA World Cup qualification
+2011-11-15,Eritrea,3,1,home,True,FIFA World Cup qualification
+2011-11-26,Tanzania,1,0,away,True,CECAFA Cup
+2011-11-29,Zimbabwe,2,0,neutral,True,CECAFA Cup
+2011-12-02,Djibouti,5,2,neutral,True,CECAFA Cup
+2011-12-05,Zanzibar,2,1,neutral,True,CECAFA Cup
+2011-12-08,Sudan,2,1,neutral,True,CECAFA Cup
+2011-12-10,Uganda,2,2,neutral,True,CECAFA Cup
+2012-02-29,Nigeria,0,0,home,True,African Cup of Nations qualification
+2012-05-23,Libya,0,2,neutral,False,Friendly
+2012-05-27,Tunisia,1,5,away,False,Friendly
+2012-05-30,Chad,1,1,neutral,False,Friendly
+2012-06-02,Algeria,0,4,away,True,FIFA World Cup qualification
+2012-06-10,Benin,1,1,home,True,FIFA World Cup qualification
+2012-06-16,Nigeria,0,2,away,True,African Cup of Nations qualification
+2012-10-13,Namibia,0,0,away,False,Friendly
+2012-11-14,Namibia,2,2,home,False,Friendly
+2012-11-26,Malawi,2,0,neutral,True,CECAFA Cup
+2012-11-29,Zanzibar,1,2,neutral,True,CECAFA Cup
+2012-12-01,Eritrea,2,0,neutral,True,CECAFA Cup
+2012-12-03,Tanzania,0,2,neutral,True,CECAFA Cup
+2012-12-22,Angola,0,1,away,False,Friendly
+2013-02-06,Uganda,2,2,home,False,Friendly
+2013-03-20,Libya,0,1,home,False,Friendly
+2013-03-24,Mali,1,2,home,True,FIFA World Cup qualification
+2013-06-09,Mali,1,1,away,True,FIFA World Cup qualification
+2013-06-16,Algeria,0,1,home,True,FIFA World Cup qualification
+2013-08-14,Malawi,0,1,home,False,Friendly
+2013-09-08,Benin,0,2,away,True,FIFA World Cup qualification
+2013-11-16,Uganda,0,0,away,False,Friendly
+2013-11-29,Uganda,0,1,neutral,True,CECAFA Cup
+2013-12-02,Sudan,0,1,neutral,True,CECAFA Cup
+2013-12-05,Eritrea,1,0,neutral,True,CECAFA Cup
+2013-12-07,Kenya,0,1,away,True,CECAFA Cup
+2014-03-05,Burundi,1,1,away,False,Friendly
+2014-05-18,Libya,0,0,neutral,True,African Cup of Nations qualification
+2014-05-31,Libya,3,0,home,True,African Cup of Nations qualification
+2014-07-12,Gabon,1,0,home,False,Friendly
+2014-07-20,Congo,0,2,away,True,African Cup of Nations qualification
+2014-07-27,Gabon,1,0,away,False,Friendly
+2014-08-02,Congo,2,0,home,True,African Cup of Nations qualification
+2015-03-29,Zambia,0,2,away,False,Friendly
+2015-06-06,Kenya,0,0,home,False,Friendly
+2015-06-07,Tanzania,2,0,home,False,Friendly
+2015-06-14,Mozambique,1,0,away,True,African Cup of Nations qualification
+2015-08-28,Ethiopia,3,1,home,False,Friendly
+2015-09-05,Ghana,0,1,home,True,African Cup of Nations qualification
+2015-09-12,Gabon,0,1,home,False,Friendly
+2015-11-13,Libya,0,1,neutral,True,FIFA World Cup qualification
+2015-11-17,Libya,1,3,home,True,FIFA World Cup qualification
+2015-11-21,Ethiopia,1,0,away,True,CECAFA Cup
+2015-11-24,Tanzania,1,2,neutral,True,CECAFA Cup
+2015-11-27,Somalia,3,0,neutral,True,CECAFA Cup
+2015-12-01,Kenya,0,0,neutral,True,CECAFA Cup
+2015-12-03,Sudan,1,1,neutral,True,CECAFA Cup
+2015-12-05,Uganda,0,1,neutral,True,CECAFA Cup
+2016-01-06,Cameroon,1,1,home,False,Friendly
+2016-01-10,DR Congo,1,0,home,False,Friendly
+2016-03-26,Mauritius,0,1,away,True,African Cup of Nations qualification
+2016-03-29,Mauritius,5,0,home,True,African Cup of Nations qualification
+2016-05-28,Senegal,0,2,home,False,Friendly
+2016-06-04,Mozambique,2,3,home,True,African Cup of Nations qualification
+2016-09-03,Ghana,1,1,away,True,African Cup of Nations qualification
+2017-06-11,Central African Republic,1,2,away,True,African Cup of Nations qualification
+2017-08-07,Sudan,2,1,home,False,Friendly
+2017-12-03,Kenya,0,2,away,True,CECAFA Cup
+2017-12-05,Zanzibar,1,3,neutral,True,CECAFA Cup
+2017-12-07,Libya,0,0,neutral,True,CECAFA Cup
+2017-12-09,Tanzania,2,1,neutral,True,CECAFA Cup
+2018-09-09,Ivory Coast,1,2,home,True,African Cup of Nations qualification
+2018-10-12,Guinea,0,2,away,True,African Cup of Nations qualification
+2018-10-16,Guinea,1,1,home,True,African Cup of Nations qualification
+2018-11-18,Central African Republic,2,2,home,True,African Cup of Nations qualification
+2019-03-23,Ivory Coast,0,3,away,True,African Cup of Nations qualification
+2019-09-05,Seychelles,3,0,away,True,FIFA World Cup qualification
+2019-09-10,Seychelles,7,0,home,True,FIFA World Cup qualification
+2019-09-18,DR Congo,3,2,away,False,Friendly
+2019-10-14,Tanzania,0,0,home,False,Friendly
+2019-11-14,Mozambique,0,2,away,True,African Cup of Nations qualification
+2019-11-17,Cameroon,0,1,home,True,African Cup of Nations qualification
+2020-11-12,Cape Verde,0,0,away,True,African Cup of Nations qualification
+2020-11-17,Cape Verde,0,0,home,True,African Cup of Nations qualification
+2021-03-24,Mozambique,1,0,home,True,African Cup of Nations qualification
+2021-03-30,Cameroon,0,0,away,True,African Cup of Nations qualification
+2021-06-04,Central African Republic,2,0,home,False,Friendly
+2021-06-07,Central African Republic,5,0,home,False,Friendly
+2021-09-01,Mali,0,1,neutral,True,FIFA World Cup qualification
+2021-09-05,Kenya,1,1,home,True,FIFA World Cup qualification
+2021-10-07,Uganda,0,1,home,True,FIFA World Cup qualification
+2021-10-10,Uganda,0,1,away,True,FIFA World Cup qualification
+2021-11-11,Mali,0,3,home,True,FIFA World Cup qualification
+2021-11-15,Kenya,1,2,away,True,FIFA World Cup qualification
+2022-01-03,Guinea,3,0,home,False,Friendly
+2022-01-06,Guinea,0,2,home,False,Friendly
+2022-06-02,Mozambique,1,1,neutral,True,African Cup of Nations qualification
+2022-06-07,Senegal,0,1,away,True,African Cup of Nations qualification
+2022-09-23,Equatorial Guinea,0,0,neutral,False,Friendly
+2022-11-17,Sudan,0,0,home,False,Friendly
+2022-11-19,Sudan,1,0,home,False,Friendly
+2023-03-19,Ethiopia,0,1,away,False,Friendly
+2023-03-22,Benin,1,1,away,True,African Cup of Nations qualification
+2023-03-29,Benin,0,3,home,True,African Cup of Nations qualification
+2023-06-18,Mozambique,0,2,home,True,African Cup of Nations qualification
+2023-09-09,Senegal,1,1,home,True,African Cup of Nations qualification
+2023-11-15,Zimbabwe,0,0,home,True,FIFA World Cup qualification
+2023-11-21,South Africa,2,0,home,True,FIFA World Cup qualification
